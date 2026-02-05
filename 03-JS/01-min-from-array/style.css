@@ -75,3 +75,17 @@ button:hover {
 	border-radius: 4px;
 	font-size: 14px;
 }
+
+.arr-elem {
+	background-color: lightblue;
+	height: 40px;
+	width: 40px;
+	border-radius: 50%;
+	text-align: center;
+	padding: 10px;
+}
+
+.min-element {
+	background-color: magenta;
+	color: white;
+}

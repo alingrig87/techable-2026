@@ -2,8 +2,6 @@ function findMin(arr) {
 	let min = arr[0];
 	let minIndex = 0;
 
-	console.log(arr);
-
 	for (let i = 1; i <= arr.length - 1; i++) {
 		if (arr[i] < min) {
 			min = arr[i];
@@ -11,7 +9,6 @@ function findMin(arr) {
 		}
 	}
 
-	console.log(min, minIndex);
 	return {
 		min: min,
 		minIndex: minIndex,
@@ -21,7 +18,6 @@ function findMin(arr) {
 function generateRandomArray() {
 	const arr = [];
 	const numberOfElements = Math.floor(Math.random() * 25);
-	console.log(numberOfElements);
 	for (let i = 0; i <= numberOfElements - 1; i++) {
 		arr.push(Math.floor((Math.random() - 0.5) * 100));
 	}
@@ -30,6 +26,7 @@ function generateRandomArray() {
 
 const arr = generateRandomArray();
 displayArray(arr);
+
 const numberInput = document.getElementById('number');
 const addNumberToArrayButton = document.getElementById('add-to-array-btn');
 
@@ -61,5 +58,7 @@ function highlightMinValue() {
 	const minIndex = minInfo.minIndex;
 
 	const arrayElements = document.getElementsByClassName('arr-elem');
-	arrayElements[minIndex].style.color = 'red';
+	// arrayElements[minIndex].style.backgroundColor = 'red';
+	// arrayElements[minIndex].style.color = 'white';
+	arrayElements[minIndex].classList.add('min-element');
 }
