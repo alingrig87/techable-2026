@@ -1,0 +1,77 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+	background-color: #f4f6f8;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+/* container principal */
+.container {
+	background: white;
+	padding: 25px;
+	border-radius: 10px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+	width: 320px;
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+/* label + input */
+label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+
+input {
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 14px;
+}
+
+/* butoane */
+button {
+	width: 100%;
+	padding: 10px;
+	border: none;
+	border-radius: 6px;
+	background-color: #3b82f6;
+	color: white;
+	font-size: 14px;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+button:hover {
+	background-color: #2563eb;
+}
+
+/* container array */
+.array-container {
+	min-height: 40px;
+	padding: 10px;
+	background-color: #f1f5f9;
+	border-radius: 6px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+/* fiecare numar din array */
+.array-container span {
+	background: #e2e8f0;
+	padding: 5px 8px;
+	border-radius: 4px;
+	font-size: 14px;
+}
